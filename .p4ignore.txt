@@ -1,0 +1,27 @@
+# Ignorer les dossiers temporaires/générés
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+FileOpenOrder/
+obj/
+bin/
+
+# Plugins : ignorer leurs sous-dossiers générés
+Plugins/**/Intermediate/
+Plugins/**/Binaries/
+Plugins/**/DerivedDataCache/
+Plugins/**/Saved/
+
+# Fichiers générés par Visual Studio
+*.pbd
+*.vcxproj
+*.vcxproj.*
+*.sln
+*.user
+.vsconfig
+*.sndbs
+*-Debug.*
